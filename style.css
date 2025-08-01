@@ -1,0 +1,34 @@
+.navbar{
+    background-color: black;
+    color: white;
+    display:flex;
+    text-align: center;
+    padding:1%;
+    justify-content: center;
+    gap: 30px;
+
+}
+.A:hover{
+    text-underline-position: below,above;
+    text-decoration: underline;
+    width: fit-content;
+}
+.S:hover{
+    text-underline-position: below,above;
+    text-decoration: underline;
+    width: fit-content;
+}
+.D:hover{
+    text-underline-position: below;
+    text-decoration: underline;
+    width: fit-content;
+}
+.F:hover{
+    text-underline-position: below,above;
+    text-decoration: underline;
+    width: fit-content;
+}
+*{
+    padding:0;
+    margin:0;
+}
